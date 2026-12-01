@@ -20,7 +20,7 @@ st.set_page_config(page_title="Halaman Modelling", layout="wide", initial_sideba
 def judul():
     st.write("""
     # Welcome to my machine learning dashboard
-    This dashboard created by : [@abelkristanto](https://www.linkedin.com/in/abelkristanto/)
+    This dashboard created by : [@akmalsyawqi](https://www.linkedin.com/in/abelkristanto/)
     """)
     st.html("<font face='Times New Roman'>This <b>is</b> a simple text in Times New Roman font.</font>")
 
@@ -32,7 +32,7 @@ def about_me():
     
     You can find me on [LinkedIn](https://www.linkedin.com/in/akmalsyawqi/) and [GitHub](https://github.com/akmalsyawqi)
     """)
-    st.video("https://www.youtube.com/watch?v=dQw4w9WgXcQ")
+    st.video("https://www.youtube.com/watch?v=u-I1FwwDhFI&list=RDu-I1FwwDhFI&start_radio=1")
 
 def iris():
     # Intro
